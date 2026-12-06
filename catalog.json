@@ -1,0 +1,1752 @@
+[
+ {
+  "id": "A-DOOR_800x800",
+  "name": "Дверь одностворчатая",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_800x800.dxf",
+  "svg": "svg/A-DOOR_800x800.svg"
+ },
+ {
+  "id": "A-DOOR_900x900",
+  "name": "Дверь одностворчатая",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_900x900.dxf",
+  "svg": "svg/A-DOOR_900x900.svg"
+ },
+ {
+  "id": "A-DOOR_1400x700",
+  "name": "Дверь двустворчатая",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1400x700.dxf",
+  "svg": "svg/A-DOOR_1400x700.svg"
+ },
+ {
+  "id": "A-DOOR_1500x150",
+  "name": "Дверь раздвижная",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1500x150.dxf",
+  "svg": "svg/A-DOOR_1500x150.svg"
+ },
+ {
+  "id": "A-DOOR_700x700",
+  "name": "Дверь одностворчатая",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_700x700.dxf",
+  "svg": "svg/A-DOOR_700x700.svg"
+ },
+ {
+  "id": "A-DOOR_1000x1000",
+  "name": "Дверь одностворчатая",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1000x1000.dxf",
+  "svg": "svg/A-DOOR_1000x1000.svg"
+ },
+ {
+  "id": "A-DOOR_1200x1200",
+  "name": "Дверь одностворчатая",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1200x1200.dxf",
+  "svg": "svg/A-DOOR_1200x1200.svg"
+ },
+ {
+  "id": "A-DOOR_1600x800",
+  "name": "Дверь двустворчатая",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1600x800.dxf",
+  "svg": "svg/A-DOOR_1600x800.svg"
+ },
+ {
+  "id": "A-DOOR_1800x900",
+  "name": "Дверь двустворчатая",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1800x900.dxf",
+  "svg": "svg/A-DOOR_1800x900.svg"
+ },
+ {
+  "id": "A-DOOR_1200x150",
+  "name": "Дверь раздвижная",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1200x150.dxf",
+  "svg": "svg/A-DOOR_1200x150.svg"
+ },
+ {
+  "id": "A-DOOR_1800x150",
+  "name": "Дверь раздвижная",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1800x150.dxf",
+  "svg": "svg/A-DOOR_1800x150.svg"
+ },
+ {
+  "id": "A-DOOR_900x900-2",
+  "name": "Дверь зеркальная (петли справа)",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_900x900-2.dxf",
+  "svg": "svg/A-DOOR_900x900-2.svg"
+ },
+ {
+  "id": "A-DOOR_1000x150",
+  "name": "Проём без двери",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_1000x150.dxf",
+  "svg": "svg/A-DOOR_1000x150.svg"
+ },
+ {
+  "id": "A-DOOR_3000x200",
+  "name": "Ворота гаражные",
+  "category": "A-DOOR",
+  "dxf": "dxf/A-DOOR_3000x200.dxf",
+  "svg": "svg/A-DOOR_3000x200.svg"
+ },
+ {
+  "id": "A-GLAZ_900x200",
+  "name": "Окно одностворчатое",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_900x200.dxf",
+  "svg": "svg/A-GLAZ_900x200.svg"
+ },
+ {
+  "id": "A-GLAZ_1500x200",
+  "name": "Окно двустворчатое",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_1500x200.dxf",
+  "svg": "svg/A-GLAZ_1500x200.svg"
+ },
+ {
+  "id": "A-GLAZ_2100x200",
+  "name": "Окно трёхсекционное",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_2100x200.dxf",
+  "svg": "svg/A-GLAZ_2100x200.svg"
+ },
+ {
+  "id": "A-GLAZ_600x200",
+  "name": "Окно, секций: 1",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_600x200.dxf",
+  "svg": "svg/A-GLAZ_600x200.svg"
+ },
+ {
+  "id": "A-GLAZ_1200x200",
+  "name": "Окно, секций: 2",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_1200x200.dxf",
+  "svg": "svg/A-GLAZ_1200x200.svg"
+ },
+ {
+  "id": "A-GLAZ_1800x200",
+  "name": "Окно, секций: 2",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_1800x200.dxf",
+  "svg": "svg/A-GLAZ_1800x200.svg"
+ },
+ {
+  "id": "A-GLAZ_1800x200-2",
+  "name": "Окно, секций: 3",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_1800x200-2.dxf",
+  "svg": "svg/A-GLAZ_1800x200-2.svg"
+ },
+ {
+  "id": "A-GLAZ_2400x200",
+  "name": "Окно, секций: 4",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_2400x200.dxf",
+  "svg": "svg/A-GLAZ_2400x200.svg"
+ },
+ {
+  "id": "A-GLAZ_3000x200",
+  "name": "Окно, секций: 5",
+  "category": "A-GLAZ",
+  "dxf": "dxf/A-GLAZ_3000x200.dxf",
+  "svg": "svg/A-GLAZ_3000x200.svg"
+ },
+ {
+  "id": "I-FURN_1600x2000",
+  "name": "Кровать двуспальная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x2000.dxf",
+  "svg": "svg/I-FURN_1600x2000.svg"
+ },
+ {
+  "id": "I-FURN_900x2000",
+  "name": "Кровать односпальная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x2000.dxf",
+  "svg": "svg/I-FURN_900x2000.svg"
+ },
+ {
+  "id": "I-FURN_2100x900",
+  "name": "Диван трёхместный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2100x900.dxf",
+  "svg": "svg/I-FURN_2100x900.svg"
+ },
+ {
+  "id": "I-FURN_800x850",
+  "name": "Кресло",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x850.dxf",
+  "svg": "svg/I-FURN_800x850.svg"
+ },
+ {
+  "id": "I-FURN_1600x1800",
+  "name": "Стол обеденный со стульями",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x1800.dxf",
+  "svg": "svg/I-FURN_1600x1800.svg"
+ },
+ {
+  "id": "I-FURN_450x450",
+  "name": "Стул",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_450x450.dxf",
+  "svg": "svg/I-FURN_450x450.svg"
+ },
+ {
+  "id": "I-FURN_1400x700",
+  "name": "Стол письменный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1400x700.dxf",
+  "svg": "svg/I-FURN_1400x700.svg"
+ },
+ {
+  "id": "I-FURN_1800x600",
+  "name": "Шкаф платяной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x600.dxf",
+  "svg": "svg/I-FURN_1800x600.svg"
+ },
+ {
+  "id": "I-FURN_800x800",
+  "name": "Столик журнальный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x800.dxf",
+  "svg": "svg/I-FURN_800x800.svg"
+ },
+ {
+  "id": "I-FURN_1600x400",
+  "name": "Тумба под ТВ",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x400.dxf",
+  "svg": "svg/I-FURN_1600x400.svg"
+ },
+ {
+  "id": "I-FURN_1400x2000",
+  "name": "Кровать двуспальная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1400x2000.dxf",
+  "svg": "svg/I-FURN_1400x2000.svg"
+ },
+ {
+  "id": "I-FURN_1800x2000",
+  "name": "Кровать двуспальная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x2000.dxf",
+  "svg": "svg/I-FURN_1800x2000.svg"
+ },
+ {
+  "id": "I-FURN_2000x2000",
+  "name": "Кровать двуспальная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2000x2000.dxf",
+  "svg": "svg/I-FURN_2000x2000.svg"
+ },
+ {
+  "id": "I-FURN_800x2000",
+  "name": "Кровать односпальная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x2000.dxf",
+  "svg": "svg/I-FURN_800x2000.svg"
+ },
+ {
+  "id": "I-FURN_1200x2000",
+  "name": "Кровать односпальная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x2000.dxf",
+  "svg": "svg/I-FURN_1200x2000.svg"
+ },
+ {
+  "id": "I-FURN_500x400",
+  "name": "Тумбочка прикроватная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_500x400.dxf",
+  "svg": "svg/I-FURN_500x400.svg"
+ },
+ {
+  "id": "I-FURN_1200x500",
+  "name": "Комод",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x500.dxf",
+  "svg": "svg/I-FURN_1200x500.svg"
+ },
+ {
+  "id": "I-FURN_1000x500",
+  "name": "Шкаф платяной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1000x500.dxf",
+  "svg": "svg/I-FURN_1000x500.svg"
+ },
+ {
+  "id": "I-FURN_1200x600",
+  "name": "Шкаф платяной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x600.dxf",
+  "svg": "svg/I-FURN_1200x600.svg"
+ },
+ {
+  "id": "I-FURN_2400x600",
+  "name": "Шкаф платяной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2400x600.dxf",
+  "svg": "svg/I-FURN_2400x600.svg"
+ },
+ {
+  "id": "I-FURN_3000x600",
+  "name": "Шкаф платяной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_3000x600.dxf",
+  "svg": "svg/I-FURN_3000x600.svg"
+ },
+ {
+  "id": "I-FURN_1600x900",
+  "name": "Диван двухместный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x900.dxf",
+  "svg": "svg/I-FURN_1600x900.svg"
+ },
+ {
+  "id": "I-FURN_2600x950",
+  "name": "Диван четырёхместный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2600x950.dxf",
+  "svg": "svg/I-FURN_2600x950.svg"
+ },
+ {
+  "id": "I-FURN_2400x1600",
+  "name": "Диван угловой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2400x1600.dxf",
+  "svg": "svg/I-FURN_2400x1600.svg"
+ },
+ {
+  "id": "I-FURN_700x750",
+  "name": "Кресло",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_700x750.dxf",
+  "svg": "svg/I-FURN_700x750.svg"
+ },
+ {
+  "id": "I-FURN_900x900",
+  "name": "Кресло",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x900.dxf",
+  "svg": "svg/I-FURN_900x900.svg"
+ },
+ {
+  "id": "I-FURN_500x500",
+  "name": "Пуф",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_500x500.dxf",
+  "svg": "svg/I-FURN_500x500.svg"
+ },
+ {
+  "id": "I-FURN_900x600",
+  "name": "Столик журнальный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x600.dxf",
+  "svg": "svg/I-FURN_900x600.svg"
+ },
+ {
+  "id": "I-FURN_1200x600-2",
+  "name": "Столик овальный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x600-2.dxf",
+  "svg": "svg/I-FURN_1200x600-2.svg"
+ },
+ {
+  "id": "I-FURN_500x500-2",
+  "name": "Столик приставной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_500x500-2.dxf",
+  "svg": "svg/I-FURN_500x500-2.svg"
+ },
+ {
+  "id": "I-FURN_1200x400",
+  "name": "Тумба под ТВ",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x400.dxf",
+  "svg": "svg/I-FURN_1200x400.svg"
+ },
+ {
+  "id": "I-FURN_2000x400",
+  "name": "Тумба под ТВ",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2000x400.dxf",
+  "svg": "svg/I-FURN_2000x400.svg"
+ },
+ {
+  "id": "I-FURN_1200x300",
+  "name": "Стеллаж",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x300.dxf",
+  "svg": "svg/I-FURN_1200x300.svg"
+ },
+ {
+  "id": "I-FURN_2000x3000",
+  "name": "Ковёр",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2000x3000.dxf",
+  "svg": "svg/I-FURN_2000x3000.svg"
+ },
+ {
+  "id": "I-FURN_1200x1730",
+  "name": "Стол обеденный, стульев: 4",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x1730.dxf",
+  "svg": "svg/I-FURN_1200x1730.svg"
+ },
+ {
+  "id": "I-FURN_1800x1830",
+  "name": "Стол обеденный, стульев: 6",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x1830.dxf",
+  "svg": "svg/I-FURN_1800x1830.svg"
+ },
+ {
+  "id": "I-FURN_2400x1930",
+  "name": "Стол обеденный, стульев: 8",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2400x1930.dxf",
+  "svg": "svg/I-FURN_2400x1930.svg"
+ },
+ {
+  "id": "I-FURN_2000x2000-2",
+  "name": "Стол круглый, стульев: 4",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2000x2000-2.dxf",
+  "svg": "svg/I-FURN_2000x2000-2.svg"
+ },
+ {
+  "id": "I-FURN_600x600",
+  "name": "Стул офисный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_600x600.dxf",
+  "svg": "svg/I-FURN_600x600.svg"
+ },
+ {
+  "id": "I-FURN_360x360",
+  "name": "Стул барный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_360x360.dxf",
+  "svg": "svg/I-FURN_360x360.svg"
+ },
+ {
+  "id": "I-FURN_1200x600-3",
+  "name": "Стол письменный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x600-3.dxf",
+  "svg": "svg/I-FURN_1200x600-3.svg"
+ },
+ {
+  "id": "I-FURN_1600x700",
+  "name": "Стол письменный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x700.dxf",
+  "svg": "svg/I-FURN_1600x700.svg"
+ },
+ {
+  "id": "I-FURN_1800x1400",
+  "name": "Стол угловой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x1400.dxf",
+  "svg": "svg/I-FURN_1800x1400.svg"
+ },
+ {
+  "id": "P-FIXT_380x680",
+  "name": "Унитаз",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_380x680.dxf",
+  "svg": "svg/P-FIXT_380x680.svg"
+ },
+ {
+  "id": "P-FIXT_600x450",
+  "name": "Раковина",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_600x450.dxf",
+  "svg": "svg/P-FIXT_600x450.svg"
+ },
+ {
+  "id": "P-FIXT_1700x750",
+  "name": "Ванна",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1700x750.dxf",
+  "svg": "svg/P-FIXT_1700x750.svg"
+ },
+ {
+  "id": "P-FIXT_900x900",
+  "name": "Душевой поддон",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_900x900.dxf",
+  "svg": "svg/P-FIXT_900x900.svg"
+ },
+ {
+  "id": "P-FIXT_380x560",
+  "name": "Биде",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_380x560.dxf",
+  "svg": "svg/P-FIXT_380x560.svg"
+ },
+ {
+  "id": "P-FIXT_500x400",
+  "name": "Раковина",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_500x400.dxf",
+  "svg": "svg/P-FIXT_500x400.svg"
+ },
+ {
+  "id": "P-FIXT_1200x500",
+  "name": "Раковина двойная",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1200x500.dxf",
+  "svg": "svg/P-FIXT_1200x500.svg"
+ },
+ {
+  "id": "P-FIXT_1500x700",
+  "name": "Ванна",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1500x700.dxf",
+  "svg": "svg/P-FIXT_1500x700.svg"
+ },
+ {
+  "id": "P-FIXT_1800x800",
+  "name": "Ванна",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1800x800.dxf",
+  "svg": "svg/P-FIXT_1800x800.svg"
+ },
+ {
+  "id": "P-FIXT_1500x1500",
+  "name": "Ванна угловая",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1500x1500.dxf",
+  "svg": "svg/P-FIXT_1500x1500.svg"
+ },
+ {
+  "id": "P-FIXT_800x800",
+  "name": "Душевой поддон",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_800x800.dxf",
+  "svg": "svg/P-FIXT_800x800.svg"
+ },
+ {
+  "id": "P-FIXT_900x1200",
+  "name": "Душевой поддон",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_900x1200.dxf",
+  "svg": "svg/P-FIXT_900x1200.svg"
+ },
+ {
+  "id": "P-FIXT_1000x1000",
+  "name": "Душевой поддон",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1000x1000.dxf",
+  "svg": "svg/P-FIXT_1000x1000.svg"
+ },
+ {
+  "id": "P-FIXT_900x900-2",
+  "name": "Душ угловой",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_900x900-2.dxf",
+  "svg": "svg/P-FIXT_900x900-2.svg"
+ },
+ {
+  "id": "I-KITC_600x600",
+  "name": "Плита 4 конфорки",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x600.dxf",
+  "svg": "svg/I-KITC_600x600.svg"
+ },
+ {
+  "id": "I-KITC_800x600",
+  "name": "Мойка двойная",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_800x600.dxf",
+  "svg": "svg/I-KITC_800x600.svg"
+ },
+ {
+  "id": "I-KITC_600x650",
+  "name": "Холодильник",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x650.dxf",
+  "svg": "svg/I-KITC_600x650.svg"
+ },
+ {
+  "id": "I-KITC_600x500",
+  "name": "Мойка одинарная",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x500.dxf",
+  "svg": "svg/I-KITC_600x500.svg"
+ },
+ {
+  "id": "I-KITC_900x700",
+  "name": "Холодильник двухдверный",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_900x700.dxf",
+  "svg": "svg/I-KITC_900x700.svg"
+ },
+ {
+  "id": "I-KITC_600x600-2",
+  "name": "Посудомоечная машина",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x600-2.dxf",
+  "svg": "svg/I-KITC_600x600-2.svg"
+ },
+ {
+  "id": "I-KITC_600x600-3",
+  "name": "Стиральная машина",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x600-3.dxf",
+  "svg": "svg/I-KITC_600x600-3.svg"
+ },
+ {
+  "id": "I-KITC_600x500-2",
+  "name": "Вытяжка",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x500-2.dxf",
+  "svg": "svg/I-KITC_600x500-2.svg"
+ },
+ {
+  "id": "I-KITC_400x600",
+  "name": "Шкаф кухонный нижний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_400x600.dxf",
+  "svg": "svg/I-KITC_400x600.svg"
+ },
+ {
+  "id": "I-KITC_600x600-4",
+  "name": "Шкаф кухонный нижний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x600-4.dxf",
+  "svg": "svg/I-KITC_600x600-4.svg"
+ },
+ {
+  "id": "I-KITC_800x600-2",
+  "name": "Шкаф кухонный нижний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_800x600-2.dxf",
+  "svg": "svg/I-KITC_800x600-2.svg"
+ },
+ {
+  "id": "I-KITC_600x350",
+  "name": "Шкаф кухонный верхний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x350.dxf",
+  "svg": "svg/I-KITC_600x350.svg"
+ },
+ {
+  "id": "I-KITC_800x350",
+  "name": "Шкаф кухонный верхний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_800x350.dxf",
+  "svg": "svg/I-KITC_800x350.svg"
+ },
+ {
+  "id": "I-KITC_2000x900",
+  "name": "Кухонный остров",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_2000x900.dxf",
+  "svg": "svg/I-KITC_2000x900.svg"
+ },
+ {
+  "id": "A-MISC_900x2700",
+  "name": "Лестница прямая",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_900x2700.dxf",
+  "svg": "svg/A-MISC_900x2700.svg"
+ },
+ {
+  "id": "A-MISC_400x400",
+  "name": "Колонна",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_400x400.dxf",
+  "svg": "svg/A-MISC_400x400.svg"
+ },
+ {
+  "id": "A-MISC_1000x100",
+  "name": "Радиатор",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1000x100.dxf",
+  "svg": "svg/A-MISC_1000x100.svg"
+ },
+ {
+  "id": "A-MISC_300x300",
+  "name": "Колонна",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_300x300.dxf",
+  "svg": "svg/A-MISC_300x300.svg"
+ },
+ {
+  "id": "A-MISC_400x400-2",
+  "name": "Колонна круглая",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_400x400-2.dxf",
+  "svg": "svg/A-MISC_400x400-2.svg"
+ },
+ {
+  "id": "A-MISC_1000x3000",
+  "name": "Лестница прямая",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1000x3000.dxf",
+  "svg": "svg/A-MISC_1000x3000.svg"
+ },
+ {
+  "id": "A-MISC_1200x3300",
+  "name": "Лестница прямая",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1200x3300.dxf",
+  "svg": "svg/A-MISC_1200x3300.svg"
+ },
+ {
+  "id": "A-MISC_1600x1600",
+  "name": "Лестница винтовая",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1600x1600.dxf",
+  "svg": "svg/A-MISC_1600x1600.svg"
+ },
+ {
+  "id": "A-MISC_1600x1800",
+  "name": "Лифт",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1600x1800.dxf",
+  "svg": "svg/A-MISC_1600x1800.svg"
+ },
+ {
+  "id": "A-MISC_600x100",
+  "name": "Радиатор",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_600x100.dxf",
+  "svg": "svg/A-MISC_600x100.svg"
+ },
+ {
+  "id": "A-MISC_1400x100",
+  "name": "Радиатор",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1400x100.dxf",
+  "svg": "svg/A-MISC_1400x100.svg"
+ },
+ {
+  "id": "E-LITE_200x200",
+  "name": "Розетка",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_200x200.dxf",
+  "svg": "svg/E-LITE_200x200.svg"
+ },
+ {
+  "id": "E-LITE_200x200-2",
+  "name": "Выключатель",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_200x200-2.dxf",
+  "svg": "svg/E-LITE_200x200-2.svg"
+ },
+ {
+  "id": "E-LITE_300x300",
+  "name": "Светильник потолочный",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_300x300.dxf",
+  "svg": "svg/E-LITE_300x300.svg"
+ },
+ {
+  "id": "E-LITE_200x200-3",
+  "name": "Бра",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_200x200-3.dxf",
+  "svg": "svg/E-LITE_200x200-3.svg"
+ },
+ {
+  "id": "E-LITE_200x200-4",
+  "name": "Спот",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_200x200-4.dxf",
+  "svg": "svg/E-LITE_200x200-4.svg"
+ },
+ {
+  "id": "E-LITE_600x600",
+  "name": "Люстра",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_600x600.dxf",
+  "svg": "svg/E-LITE_600x600.svg"
+ },
+ {
+  "id": "E-LITE_400x500",
+  "name": "Электрощиток",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_400x500.dxf",
+  "svg": "svg/E-LITE_400x500.svg"
+ },
+ {
+  "id": "L-PLNT_3000x3000",
+  "name": "Дерево",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_3000x3000.dxf",
+  "svg": "svg/L-PLNT_3000x3000.svg"
+ },
+ {
+  "id": "L-PLNT_5000x5000",
+  "name": "Дерево крупное",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_5000x5000.dxf",
+  "svg": "svg/L-PLNT_5000x5000.svg"
+ },
+ {
+  "id": "L-PLNT_1000x1000",
+  "name": "Кустарник",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_1000x1000.dxf",
+  "svg": "svg/L-PLNT_1000x1000.svg"
+ },
+ {
+  "id": "L-PLNT_2000x1400",
+  "name": "Клумба",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_2000x1400.dxf",
+  "svg": "svg/L-PLNT_2000x1400.svg"
+ },
+ {
+  "id": "L-PLNT_4500x1800",
+  "name": "Автомобиль",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_4500x1800.dxf",
+  "svg": "svg/L-PLNT_4500x1800.svg"
+ },
+ {
+  "id": "L-PLNT_2500x5000",
+  "name": "Парковочное место",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_2500x5000.dxf",
+  "svg": "svg/L-PLNT_2500x5000.svg"
+ },
+ {
+  "id": "I-FURN_900x2000-2",
+  "name": "Кровать двухъярусная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x2000-2.dxf",
+  "svg": "svg/I-FURN_900x2000-2.svg"
+ },
+ {
+  "id": "I-FURN_700x1300",
+  "name": "Кроватка детская",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_700x1300.dxf",
+  "svg": "svg/I-FURN_700x1300.svg"
+ },
+ {
+  "id": "I-FURN_1400x600",
+  "name": "Стол компьютерный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1400x600.dxf",
+  "svg": "svg/I-FURN_1400x600.svg"
+ },
+ {
+  "id": "I-FURN_2200x1100",
+  "name": "Стол переговорный, мест: 8",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2200x1100.dxf",
+  "svg": "svg/I-FURN_2200x1100.svg"
+ },
+ {
+  "id": "I-FURN_1200x400-2",
+  "name": "Шкаф для обуви",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x400-2.dxf",
+  "svg": "svg/I-FURN_1200x400-2.svg"
+ },
+ {
+  "id": "I-FURN_1500x400",
+  "name": "Пианино",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1500x400.dxf",
+  "svg": "svg/I-FURN_1500x400.svg"
+ },
+ {
+  "id": "I-FURN_700x1900",
+  "name": "Шезлонг",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_700x1900.dxf",
+  "svg": "svg/I-FURN_700x1900.svg"
+ },
+ {
+  "id": "P-FIXT_400x600",
+  "name": "Писсуар",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_400x600.dxf",
+  "svg": "svg/P-FIXT_400x600.svg"
+ },
+ {
+  "id": "P-FIXT_1700x800",
+  "name": "Ванна отдельностоящая",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1700x800.dxf",
+  "svg": "svg/P-FIXT_1700x800.svg"
+ },
+ {
+  "id": "P-FIXT_500x500",
+  "name": "Раковина круглая",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_500x500.dxf",
+  "svg": "svg/P-FIXT_500x500.svg"
+ },
+ {
+  "id": "P-FIXT_400x400",
+  "name": "Трап душевой",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_400x400.dxf",
+  "svg": "svg/P-FIXT_400x400.svg"
+ },
+ {
+  "id": "P-FIXT_600x600",
+  "name": "Водонагреватель",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_600x600.dxf",
+  "svg": "svg/P-FIXT_600x600.svg"
+ },
+ {
+  "id": "I-KITC_900x600",
+  "name": "Плита 5 конфорок",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_900x600.dxf",
+  "svg": "svg/I-KITC_900x600.svg"
+ },
+ {
+  "id": "I-KITC_600x550",
+  "name": "Духовой шкаф",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_600x550.dxf",
+  "svg": "svg/I-KITC_600x550.svg"
+ },
+ {
+  "id": "I-KITC_500x350",
+  "name": "Микроволновая печь",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_500x350.dxf",
+  "svg": "svg/I-KITC_500x350.svg"
+ },
+ {
+  "id": "I-KITC_900x900",
+  "name": "Шкаф угловой нижний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_900x900.dxf",
+  "svg": "svg/I-KITC_900x900.svg"
+ },
+ {
+  "id": "I-KITC_1800x1030",
+  "name": "Барная стойка",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_1800x1030.dxf",
+  "svg": "svg/I-KITC_1800x1030.svg"
+ },
+ {
+  "id": "A-MISC_2400x2400",
+  "name": "Лестница Г-образная",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_2400x2400.dxf",
+  "svg": "svg/A-MISC_2400x2400.svg"
+ },
+ {
+  "id": "A-MISC_2200x3000",
+  "name": "Лестница П-образная",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_2200x3000.dxf",
+  "svg": "svg/A-MISC_2200x3000.svg"
+ },
+ {
+  "id": "A-MISC_1200x3000",
+  "name": "Пандус",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1200x3000.dxf",
+  "svg": "svg/A-MISC_1200x3000.svg"
+ },
+ {
+  "id": "A-MISC_600x400",
+  "name": "Вентиляционная шахта",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_600x400.dxf",
+  "svg": "svg/A-MISC_600x400.svg"
+ },
+ {
+  "id": "A-MISC_1200x700",
+  "name": "Камин",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1200x700.dxf",
+  "svg": "svg/A-MISC_1200x700.svg"
+ },
+ {
+  "id": "E-LITE_300x200",
+  "name": "Розетка двойная",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_300x200.dxf",
+  "svg": "svg/E-LITE_300x200.svg"
+ },
+ {
+  "id": "E-LITE_250x200",
+  "name": "Выключатель двухклавишный",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_250x200.dxf",
+  "svg": "svg/E-LITE_250x200.svg"
+ },
+ {
+  "id": "E-LITE_1200x200",
+  "name": "Светильник линейный",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_1200x200.dxf",
+  "svg": "svg/E-LITE_1200x200.svg"
+ },
+ {
+  "id": "E-LITE_300x300-2",
+  "name": "Датчик дыма",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_300x300-2.dxf",
+  "svg": "svg/E-LITE_300x300-2.svg"
+ },
+ {
+  "id": "E-LITE_900x200",
+  "name": "Кондиционер, внутренний блок",
+  "category": "E-LITE",
+  "dxf": "dxf/E-LITE_900x200.dxf",
+  "svg": "svg/E-LITE_900x200.svg"
+ },
+ {
+  "id": "L-PLNT_1800x600",
+  "name": "Скамейка",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_1800x600.dxf",
+  "svg": "svg/L-PLNT_1800x600.svg"
+ },
+ {
+  "id": "L-PLNT_1600x1600",
+  "name": "Стол уличный с зонтом",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_1600x1600.dxf",
+  "svg": "svg/L-PLNT_1600x1600.svg"
+ },
+ {
+  "id": "L-PLNT_600x1800",
+  "name": "Велосипед",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_600x1800.dxf",
+  "svg": "svg/L-PLNT_600x1800.svg"
+ },
+ {
+  "id": "L-PLNT_4000x2500",
+  "name": "Бассейн",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_4000x2500.dxf",
+  "svg": "svg/L-PLNT_4000x2500.svg"
+ },
+ {
+  "id": "L-PLNT_500x500",
+  "name": "Уличный фонарь",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_500x500.dxf",
+  "svg": "svg/L-PLNT_500x500.svg"
+ },
+ {
+  "id": "L-PLNT_3000x2600",
+  "name": "Беседка",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_3000x2600.dxf",
+  "svg": "svg/L-PLNT_3000x2600.svg"
+ },
+ {
+  "id": "I-FURN_600x450",
+  "name": "Комод",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_600x450.dxf",
+  "svg": "svg/I-FURN_600x450.svg"
+ },
+ {
+  "id": "I-FURN_900x450",
+  "name": "Комод",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x450.dxf",
+  "svg": "svg/I-FURN_900x450.svg"
+ },
+ {
+  "id": "I-FURN_1500x450",
+  "name": "Комод длинный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1500x450.dxf",
+  "svg": "svg/I-FURN_1500x450.svg"
+ },
+ {
+  "id": "I-FURN_1800x450",
+  "name": "Комод длинный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x450.dxf",
+  "svg": "svg/I-FURN_1800x450.svg"
+ },
+ {
+  "id": "I-FURN_800x600",
+  "name": "Шкаф-купе",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x600.dxf",
+  "svg": "svg/I-FURN_800x600.svg"
+ },
+ {
+  "id": "I-FURN_1600x600",
+  "name": "Шкаф-купе",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x600.dxf",
+  "svg": "svg/I-FURN_1600x600.svg"
+ },
+ {
+  "id": "I-FURN_2000x600",
+  "name": "Шкаф-купе",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2000x600.dxf",
+  "svg": "svg/I-FURN_2000x600.svg"
+ },
+ {
+  "id": "I-FURN_800x300",
+  "name": "Стеллаж открытый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x300.dxf",
+  "svg": "svg/I-FURN_800x300.svg"
+ },
+ {
+  "id": "I-FURN_1600x300",
+  "name": "Стеллаж открытый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x300.dxf",
+  "svg": "svg/I-FURN_1600x300.svg"
+ },
+ {
+  "id": "I-FURN_800x800-2",
+  "name": "Стол обеденный без стульев",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x800-2.dxf",
+  "svg": "svg/I-FURN_800x800-2.svg"
+ },
+ {
+  "id": "I-FURN_1200x800",
+  "name": "Стол обеденный без стульев",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x800.dxf",
+  "svg": "svg/I-FURN_1200x800.svg"
+ },
+ {
+  "id": "I-FURN_1600x900-2",
+  "name": "Стол обеденный без стульев",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x900-2.dxf",
+  "svg": "svg/I-FURN_1600x900-2.svg"
+ },
+ {
+  "id": "I-FURN_700x700",
+  "name": "Стол круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_700x700.dxf",
+  "svg": "svg/I-FURN_700x700.svg"
+ },
+ {
+  "id": "I-FURN_900x900-2",
+  "name": "Стол круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x900-2.dxf",
+  "svg": "svg/I-FURN_900x900-2.svg"
+ },
+ {
+  "id": "I-FURN_1200x1200",
+  "name": "Стол круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x1200.dxf",
+  "svg": "svg/I-FURN_1200x1200.svg"
+ },
+ {
+  "id": "I-FURN_1600x900-3",
+  "name": "Бильярдный стол мини",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x900-3.dxf",
+  "svg": "svg/I-FURN_1600x900-3.svg"
+ },
+ {
+  "id": "I-FURN_2740x1525",
+  "name": "Стол теннисный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2740x1525.dxf",
+  "svg": "svg/I-FURN_2740x1525.svg"
+ },
+ {
+  "id": "I-FURN_1700x700",
+  "name": "Беговая дорожка",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1700x700.dxf",
+  "svg": "svg/I-FURN_1700x700.svg"
+ },
+ {
+  "id": "P-FIXT_1200x700",
+  "name": "Ванна",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1200x700.dxf",
+  "svg": "svg/P-FIXT_1200x700.svg"
+ },
+ {
+  "id": "P-FIXT_1600x750",
+  "name": "Ванна",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1600x750.dxf",
+  "svg": "svg/P-FIXT_1600x750.svg"
+ },
+ {
+  "id": "P-FIXT_800x500",
+  "name": "Тумба с раковиной",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_800x500.dxf",
+  "svg": "svg/P-FIXT_800x500.svg"
+ },
+ {
+  "id": "P-FIXT_1000x500",
+  "name": "Тумба с раковиной",
+  "category": "P-FIXT",
+  "dxf": "dxf/P-FIXT_1000x500.dxf",
+  "svg": "svg/P-FIXT_1000x500.svg"
+ },
+ {
+  "id": "I-KITC_300x600",
+  "name": "Шкаф кухонный нижний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_300x600.dxf",
+  "svg": "svg/I-KITC_300x600.svg"
+ },
+ {
+  "id": "I-KITC_450x600",
+  "name": "Шкаф кухонный нижний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_450x600.dxf",
+  "svg": "svg/I-KITC_450x600.svg"
+ },
+ {
+  "id": "I-KITC_900x600-2",
+  "name": "Шкаф кухонный нижний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_900x600-2.dxf",
+  "svg": "svg/I-KITC_900x600-2.svg"
+ },
+ {
+  "id": "I-KITC_1000x600",
+  "name": "Шкаф кухонный нижний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_1000x600.dxf",
+  "svg": "svg/I-KITC_1000x600.svg"
+ },
+ {
+  "id": "I-KITC_400x350",
+  "name": "Шкаф кухонный верхний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_400x350.dxf",
+  "svg": "svg/I-KITC_400x350.svg"
+ },
+ {
+  "id": "I-KITC_450x350",
+  "name": "Шкаф кухонный верхний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_450x350.dxf",
+  "svg": "svg/I-KITC_450x350.svg"
+ },
+ {
+  "id": "I-KITC_900x350",
+  "name": "Шкаф кухонный верхний",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_900x350.dxf",
+  "svg": "svg/I-KITC_900x350.svg"
+ },
+ {
+  "id": "I-KITC_300x500",
+  "name": "Варочная панель, конфорок: 2",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_300x500.dxf",
+  "svg": "svg/I-KITC_300x500.svg"
+ },
+ {
+  "id": "I-KITC_450x600-2",
+  "name": "Посудомоечная машина узкая",
+  "category": "I-KITC",
+  "dxf": "dxf/I-KITC_450x600-2.dxf",
+  "svg": "svg/I-KITC_450x600-2.svg"
+ },
+ {
+  "id": "A-MISC_200x200",
+  "name": "Колонна",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_200x200.dxf",
+  "svg": "svg/A-MISC_200x200.svg"
+ },
+ {
+  "id": "A-MISC_500x500",
+  "name": "Колонна",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_500x500.dxf",
+  "svg": "svg/A-MISC_500x500.svg"
+ },
+ {
+  "id": "A-MISC_600x600",
+  "name": "Колонна",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_600x600.dxf",
+  "svg": "svg/A-MISC_600x600.svg"
+ },
+ {
+  "id": "A-MISC_300x300-2",
+  "name": "Колонна круглая",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_300x300-2.dxf",
+  "svg": "svg/A-MISC_300x300-2.svg"
+ },
+ {
+  "id": "A-MISC_600x600-2",
+  "name": "Колонна круглая",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_600x600-2.dxf",
+  "svg": "svg/A-MISC_600x600-2.svg"
+ },
+ {
+  "id": "A-MISC_900x3000",
+  "name": "Лестница с обрывом марша",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_900x3000.dxf",
+  "svg": "svg/A-MISC_900x3000.svg"
+ },
+ {
+  "id": "A-MISC_1500x3600",
+  "name": "Лестница с обрывом марша",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1500x3600.dxf",
+  "svg": "svg/A-MISC_1500x3600.svg"
+ },
+ {
+  "id": "A-MISC_800x100",
+  "name": "Радиатор",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_800x100.dxf",
+  "svg": "svg/A-MISC_800x100.svg"
+ },
+ {
+  "id": "A-MISC_1800x100",
+  "name": "Радиатор",
+  "category": "A-MISC",
+  "dxf": "dxf/A-MISC_1800x100.dxf",
+  "svg": "svg/A-MISC_1800x100.svg"
+ },
+ {
+  "id": "L-PLNT_2000x2000",
+  "name": "Дерево хвойное",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_2000x2000.dxf",
+  "svg": "svg/L-PLNT_2000x2000.svg"
+ },
+ {
+  "id": "L-PLNT_4000x4000",
+  "name": "Дерево хвойное",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_4000x4000.dxf",
+  "svg": "svg/L-PLNT_4000x4000.svg"
+ },
+ {
+  "id": "L-PLNT_2000x1000",
+  "name": "Мангал с зоной",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_2000x1000.dxf",
+  "svg": "svg/L-PLNT_2000x1000.svg"
+ },
+ {
+  "id": "L-PLNT_800x2000",
+  "name": "Мотоцикл",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_800x2000.dxf",
+  "svg": "svg/L-PLNT_800x2000.svg"
+ },
+ {
+  "id": "L-PLNT_6000x2200",
+  "name": "Микроавтобус",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_6000x2200.dxf",
+  "svg": "svg/L-PLNT_6000x2200.svg"
+ },
+ {
+  "id": "L-PLNT_1100x800",
+  "name": "Контейнер мусорный",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_1100x800.dxf",
+  "svg": "svg/L-PLNT_1100x800.svg"
+ },
+ {
+  "id": "L-PLNT_3000x2000",
+  "name": "Песочница с бортом",
+  "category": "L-PLNT",
+  "dxf": "dxf/L-PLNT_3000x2000.dxf",
+  "svg": "svg/L-PLNT_3000x2000.svg"
+ },
+ {
+  "id": "I-FURN_1400x900",
+  "name": "Диван, мест: 2",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1400x900.dxf",
+  "svg": "svg/I-FURN_1400x900.svg"
+ },
+ {
+  "id": "I-FURN_1800x900",
+  "name": "Диван, мест: 2",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x900.dxf",
+  "svg": "svg/I-FURN_1800x900.svg"
+ },
+ {
+  "id": "I-FURN_2000x900",
+  "name": "Диван, мест: 3",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2000x900.dxf",
+  "svg": "svg/I-FURN_2000x900.svg"
+ },
+ {
+  "id": "I-FURN_2300x900",
+  "name": "Диван, мест: 3",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2300x900.dxf",
+  "svg": "svg/I-FURN_2300x900.svg"
+ },
+ {
+  "id": "I-FURN_2800x900",
+  "name": "Диван, мест: 4",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2800x900.dxf",
+  "svg": "svg/I-FURN_2800x900.svg"
+ },
+ {
+  "id": "I-FURN_3200x900",
+  "name": "Диван, мест: 5",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_3200x900.dxf",
+  "svg": "svg/I-FURN_3200x900.svg"
+ },
+ {
+  "id": "I-FURN_750x800",
+  "name": "Кресло с подлокотниками",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_750x800.dxf",
+  "svg": "svg/I-FURN_750x800.svg"
+ },
+ {
+  "id": "I-FURN_1000x950",
+  "name": "Кресло с подлокотниками",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1000x950.dxf",
+  "svg": "svg/I-FURN_1000x950.svg"
+ },
+ {
+  "id": "I-FURN_2600x1800",
+  "name": "Диван угловой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2600x1800.dxf",
+  "svg": "svg/I-FURN_2600x1800.svg"
+ },
+ {
+  "id": "I-FURN_2800x2000",
+  "name": "Диван угловой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2800x2000.dxf",
+  "svg": "svg/I-FURN_2800x2000.svg"
+ },
+ {
+  "id": "I-FURN_3200x2200",
+  "name": "Диван угловой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_3200x2200.dxf",
+  "svg": "svg/I-FURN_3200x2200.svg"
+ },
+ {
+  "id": "I-FURN_1000x400",
+  "name": "Банкетка",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1000x400.dxf",
+  "svg": "svg/I-FURN_1000x400.svg"
+ },
+ {
+  "id": "I-FURN_1500x400-2",
+  "name": "Банкетка",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1500x400-2.dxf",
+  "svg": "svg/I-FURN_1500x400-2.svg"
+ },
+ {
+  "id": "I-FURN_400x400",
+  "name": "Пуф круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_400x400.dxf",
+  "svg": "svg/I-FURN_400x400.svg"
+ },
+ {
+  "id": "I-FURN_700x700-2",
+  "name": "Пуф круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_700x700-2.dxf",
+  "svg": "svg/I-FURN_700x700-2.svg"
+ },
+ {
+  "id": "I-FURN_900x1900",
+  "name": "Кровать с изголовьем",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x1900.dxf",
+  "svg": "svg/I-FURN_900x1900.svg"
+ },
+ {
+  "id": "I-FURN_1600x1900",
+  "name": "Кровать с изголовьем",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1600x1900.dxf",
+  "svg": "svg/I-FURN_1600x1900.svg"
+ },
+ {
+  "id": "I-FURN_1800x2100",
+  "name": "Кровать с изголовьем",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x2100.dxf",
+  "svg": "svg/I-FURN_1800x2100.svg"
+ },
+ {
+  "id": "I-FURN_2200x2200",
+  "name": "Кровать с изголовьем",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2200x2200.dxf",
+  "svg": "svg/I-FURN_2200x2200.svg"
+ },
+ {
+  "id": "I-FURN_400x400-2",
+  "name": "Тумбочка с ящиком",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_400x400-2.dxf",
+  "svg": "svg/I-FURN_400x400-2.svg"
+ },
+ {
+  "id": "I-FURN_600x450-2",
+  "name": "Тумбочка с ящиком",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_600x450-2.dxf",
+  "svg": "svg/I-FURN_600x450-2.svg"
+ },
+ {
+  "id": "I-FURN_900x450-2",
+  "name": "Туалетный столик",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x450-2.dxf",
+  "svg": "svg/I-FURN_900x450-2.svg"
+ },
+ {
+  "id": "I-FURN_1200x450",
+  "name": "Туалетный столик",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x450.dxf",
+  "svg": "svg/I-FURN_1200x450.svg"
+ },
+ {
+  "id": "I-FURN_1000x600",
+  "name": "Стол письменный с тумбой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1000x600.dxf",
+  "svg": "svg/I-FURN_1000x600.svg"
+ },
+ {
+  "id": "I-FURN_1200x700",
+  "name": "Стол письменный с тумбой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x700.dxf",
+  "svg": "svg/I-FURN_1200x700.svg"
+ },
+ {
+  "id": "I-FURN_1800x800",
+  "name": "Стол письменный с тумбой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x800.dxf",
+  "svg": "svg/I-FURN_1800x800.svg"
+ },
+ {
+  "id": "I-FURN_2000x900-2",
+  "name": "Стол письменный с тумбой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2000x900-2.dxf",
+  "svg": "svg/I-FURN_2000x900-2.svg"
+ },
+ {
+  "id": "I-FURN_600x600-2",
+  "name": "Столик журнальный квадратный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_600x600-2.dxf",
+  "svg": "svg/I-FURN_600x600-2.svg"
+ },
+ {
+  "id": "I-FURN_1000x600-2",
+  "name": "Столик журнальный прямоугольный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1000x600-2.dxf",
+  "svg": "svg/I-FURN_1000x600-2.svg"
+ },
+ {
+  "id": "I-FURN_1100x700",
+  "name": "Столик журнальный прямоугольный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1100x700.dxf",
+  "svg": "svg/I-FURN_1100x700.svg"
+ },
+ {
+  "id": "I-FURN_400x400-3",
+  "name": "Столик кофейный круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_400x400-3.dxf",
+  "svg": "svg/I-FURN_400x400-3.svg"
+ },
+ {
+  "id": "I-FURN_600x600-3",
+  "name": "Столик кофейный круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_600x600-3.dxf",
+  "svg": "svg/I-FURN_600x600-3.svg"
+ },
+ {
+  "id": "I-FURN_800x800-3",
+  "name": "Столик кофейный круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x800-3.dxf",
+  "svg": "svg/I-FURN_800x800-3.svg"
+ },
+ {
+  "id": "I-FURN_1200x1400",
+  "name": "Обеденная группа, стульев: 2",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1200x1400.dxf",
+  "svg": "svg/I-FURN_1200x1400.svg"
+ },
+ {
+  "id": "I-FURN_1400x1400",
+  "name": "Обеденная группа, стульев: 4",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1400x1400.dxf",
+  "svg": "svg/I-FURN_1400x1400.svg"
+ },
+ {
+  "id": "I-FURN_2000x1400",
+  "name": "Обеденная группа, стульев: 6",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2000x1400.dxf",
+  "svg": "svg/I-FURN_2000x1400.svg"
+ },
+ {
+  "id": "I-FURN_3200x1400",
+  "name": "Обеденная группа, стульев: 10",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_3200x1400.dxf",
+  "svg": "svg/I-FURN_3200x1400.svg"
+ },
+ {
+  "id": "I-FURN_400x400-4",
+  "name": "Стул со спинкой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_400x400-4.dxf",
+  "svg": "svg/I-FURN_400x400-4.svg"
+ },
+ {
+  "id": "I-FURN_500x500-3",
+  "name": "Стул со спинкой",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_500x500-3.dxf",
+  "svg": "svg/I-FURN_500x500-3.svg"
+ },
+ {
+  "id": "I-FURN_420x420",
+  "name": "Табурет квадратный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_420x420.dxf",
+  "svg": "svg/I-FURN_420x420.svg"
+ },
+ {
+  "id": "I-FURN_350x350",
+  "name": "Табурет круглый",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_350x350.dxf",
+  "svg": "svg/I-FURN_350x350.svg"
+ },
+ {
+  "id": "I-FURN_900x600-2",
+  "name": "Шкаф распашной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_900x600-2.dxf",
+  "svg": "svg/I-FURN_900x600-2.svg"
+ },
+ {
+  "id": "I-FURN_1500x600",
+  "name": "Шкаф распашной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1500x600.dxf",
+  "svg": "svg/I-FURN_1500x600.svg"
+ },
+ {
+  "id": "I-FURN_2100x600",
+  "name": "Шкаф распашной",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_2100x600.dxf",
+  "svg": "svg/I-FURN_2100x600.svg"
+ },
+ {
+  "id": "I-FURN_600x350",
+  "name": "Стеллаж книжный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_600x350.dxf",
+  "svg": "svg/I-FURN_600x350.svg"
+ },
+ {
+  "id": "I-FURN_1000x400-2",
+  "name": "Стеллаж книжный",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1000x400-2.dxf",
+  "svg": "svg/I-FURN_1000x400-2.svg"
+ },
+ {
+  "id": "I-FURN_1000x450",
+  "name": "Тумба под ТВ с телевизором",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1000x450.dxf",
+  "svg": "svg/I-FURN_1000x450.svg"
+ },
+ {
+  "id": "I-FURN_1800x450-2",
+  "name": "Тумба под ТВ с телевизором",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1800x450-2.dxf",
+  "svg": "svg/I-FURN_1800x450-2.svg"
+ },
+ {
+  "id": "I-FURN_800x400",
+  "name": "Вешалка напольная",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x400.dxf",
+  "svg": "svg/I-FURN_800x400.svg"
+ },
+ {
+  "id": "I-FURN_700x500",
+  "name": "Комод средний",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_700x500.dxf",
+  "svg": "svg/I-FURN_700x500.svg"
+ },
+ {
+  "id": "I-FURN_800x500",
+  "name": "Комод средний",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_800x500.dxf",
+  "svg": "svg/I-FURN_800x500.svg"
+ },
+ {
+  "id": "I-FURN_1300x500",
+  "name": "Комод широкий",
+  "category": "I-FURN",
+  "dxf": "dxf/I-FURN_1300x500.dxf",
+  "svg": "svg/I-FURN_1300x500.svg"
+ }
+]

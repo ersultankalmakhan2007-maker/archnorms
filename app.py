@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import re
 import time
+import zipfile
 
 import numpy as np
 import pandas as pd
@@ -355,9 +356,21 @@ def block_size(bid):
 
 
 @st.cache_data(show_spinner=False)
+def load_svgs():
+    return json.loads((CAD_DIR / "svg_all.json").read_text(encoding="utf-8"))
+
+
 def svg_uri(name):
-    raw = (CAD_DIR / "svg" / f"{name}.svg").read_bytes()
-    return "data:image/svg+xml;base64," + base64.b64encode(raw).decode()
+    return "data:image/svg+xml;base64," + base64.b64encode(load_svgs()[name].encode("utf-8")).decode()
+
+
+@st.cache_data(show_spinner=False)
+def load_dxfs():
+    out = {}
+    with zipfile.ZipFile(CAD_DIR / "dxf_all.zip") as z:
+        for n in z.namelist():
+            out[n[:-4]] = z.read(n)
+    return out
 
 
 def render_cad_library(t):
@@ -369,11 +382,11 @@ def render_cad_library(t):
     st.write(t["cad_intro"].format(n=len(cat)))
     c1, c2 = st.columns(2)
     dwg = Path(__file__).parent / "arch-blocks-library-250.dwg"
-    zp = CAD_DIR / "arch-blocks-dxf-250.zip"
+    zp = CAD_DIR / "dxf_all.zip"
     if dwg.exists():
         c1.download_button(t["cad_dwg"], dwg.read_bytes(), file_name=dwg.name, mime="application/acad", use_container_width=True)
     if zp.exists():
-        c2.download_button(t["cad_zip"], zp.read_bytes(), file_name=zp.name, mime="application/zip", use_container_width=True)
+        c2.download_button(t["cad_zip"], zp.read_bytes(), file_name="arch-blocks-dxf-250.zip", mime="application/zip", use_container_width=True)
     cats = t["cad_cats"]
     all_label = t["lib_all"]
     pick = st.selectbox(t["cad_cat"], [all_label] + [cats.get(k, k) for k in cats], key=f"cad_cat_{L}")
@@ -396,9 +409,9 @@ def render_cad_library(t):
                     f'<div class="arch-card-meta">{html.escape(block_size(b["id"]))} · {html.escape(b["id"])}</div></div>',
                     unsafe_allow_html=True,
                 )
-                f = CAD_DIR / b["dxf"]
-                if f.exists():
-                    st.download_button(t["cad_dl"], f.read_bytes(), file_name=f.name, mime="application/dxf", key=f"dl_{b['id']}_{L}", use_container_width=True)
+                dxf = load_dxfs().get(b["id"])
+                if dxf:
+                    st.download_button(t["cad_dl"], dxf, file_name=f"{b['id']}.dxf", mime="application/dxf", key=f"dl_{b['id']}_{L}", use_container_width=True)
     if limit < len(view):
         if st.button(t["cad_more"], key="cad_more_btn"):
             st.session_state["cad_limit"] = limit + 12
